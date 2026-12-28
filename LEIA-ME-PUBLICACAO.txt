@@ -47,3 +47,6 @@ Versão v10: cabeçalho reduzido em celulares para mostrar mais conteúdo da age
 
 
 Versão v11: cabeçalho ainda mais compacto em celulares, com logo limitada a 180px de largura e 10vh de altura. Cache atualizado para forçar a atualização.
+
+
+VERSAO 13 - Mantida a logo original da Silvania Unhas, sem alterar a arte. Ajustado somente o tamanho de exibicao para telas de celular e computador, preservando a proporcao original (sem esticar ou achatar).
