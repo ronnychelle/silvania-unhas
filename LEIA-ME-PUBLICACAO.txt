@@ -1,0 +1,22 @@
+SILVANIA UNHAS — PACOTE PARA GITHUB PAGES
+
+Arquivos:
+- index.html: agenda
+- manifest.webmanifest: configuração para instalar como aplicativo
+- icon-192.png e icon-512.png: ícones da logo
+- sw.js: cache básico para abrir a página offline depois da primeira visita
+
+PUBLICAÇÃO:
+1. Crie um repositório GitHub (para GitHub Pages gratuito, use repositório público).
+2. Envie TODOS os arquivos desta pasta para a raiz do repositório.
+3. GitHub > Settings > Pages > Deploy from a branch > main > /(root) > Save.
+4. Aguarde o endereço HTTPS aparecer em Settings > Pages.
+
+INSTALAÇÃO NO CELULAR:
+- Android/Chrome: abra o endereço HTTPS e use o menu ⋮ > Instalar app ou Adicionar à tela inicial.
+- iPhone/Safari: Compartilhar > Adicionar à Tela de Início.
+
+IMPORTANTE:
+O cache permite abrir a página offline após a primeira visita, mas a agenda atual ainda usa armazenamento local do navegador.
+Os dados não sincronizam com outro celular. Antes de usar para clientes reais, falta conectar banco de dados online e autenticação real do painel.
+Faça backups frequentes. Não coloque dados reais até concluir a sincronização e segurança.
