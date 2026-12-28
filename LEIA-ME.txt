@@ -1,16 +1,9 @@
 SILVANIA UNHAS — AGENDA E CAIXA
 
-Como usar:
-1. Abra index.html no navegador do celular ou computador da Silvania.
-2. No primeiro acesso, escolha "Criar / redefinir senha neste aparelho".
-3. Entre no painel e cadastre os atendimentos combinados pelo WhatsApp.
-4. Ao concluir um atendimento, clique em "Concluir / receber". Isso registra a entrada no caixa.
-5. Registre compras e demais gastos na aba Caixa.
-6. Exporte backups regularmente e guarde em local seguro.
+A Silvania cadastra os atendimentos combinados pelo WhatsApp. Ao salvar um agendamento com nome e telefone, a cliente passa a ficar salva na lista de sugestões.
 
-FUNCIONAMENTO E LIMITAÇÕES:
-- Esta versão é um protótipo local: dados ficam somente no navegador/aparelho em que forem cadastrados.
-- Não existe ainda sincronização entre celulares nem publicação na internet.
-- A senha local é apenas uma proteção básica do protótipo, não substitui autenticação segura de um sistema publicado.
-- Os preços iniciais são valores de exemplo editáveis. Confirme os preços reais no menu Serviços e preços.
-- Horários sugeridos: segunda a sábado, 08h–12h e 13h–17h, em intervalos de 60 minutos.
+Para importar contatos que já estão no iPhone, siga as instruções do arquivo LEIA-ME-PUBLICACAO.txt. A importação usa um arquivo .vcf exportado pelo app Contatos do iPhone.
+
+Ao concluir um atendimento, use “Concluir / receber” para registrar a entrada no caixa. Registre compras e demais gastos na aba Caixa. Os serviços e preços podem ser alterados na aba Serviços e preços.
+
+Exporte backups regularmente e mantenha o arquivo .vcf e os dados dos clientes em local privado.
