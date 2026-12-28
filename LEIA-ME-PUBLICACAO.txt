@@ -40,5 +40,4 @@ ARQUIVOS
 
 VERSÃO v8: área inferior de status da nuvem, botões de backup e Sair e texto explicativo removidos da tela principal. A sincronização automática continua ativa.
 
-
-Versão v9: logo responsiva, ajusta largura e altura automaticamente conforme a tela do celular ou computador.
+Versão v9: logo ampliada e responsiva, mantendo proporção em celulares e computadores.
