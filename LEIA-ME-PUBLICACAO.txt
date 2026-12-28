@@ -44,3 +44,6 @@ Versão v9: logo ampliada e responsiva, mantendo proporção em celulares e comp
 
 
 Versão v10: cabeçalho reduzido em celulares para mostrar mais conteúdo da agenda; logo continua proporcional e responsiva.
+
+
+Versão v11: cabeçalho ainda mais compacto em celulares, com logo limitada a 180px de largura e 10vh de altura. Cache atualizado para forçar a atualização.
