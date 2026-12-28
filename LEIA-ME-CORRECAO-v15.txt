@@ -1,0 +1,18 @@
+SILVANIA UNHAS — CORREÇÃO v15
+
+Correções:
+1. Ao atualizar ou reabrir o aplicativo, ele recupera a sessão já autenticada do Supabase e abre a agenda sem pedir usuário e senha novamente.
+2. A sessão fica configurada para persistir e renovar o token automaticamente.
+3. O formulário de alteração de senha fica fechado inicialmente. Para abrir, use o botão “Alterar senha”. Depois de salvar uma nova senha com sucesso, o formulário fecha.
+4. Cache do Service Worker atualizado para v15.
+
+PUBLICAÇÃO:
+1. Extraia este ZIP.
+2. No repositório GitHub ronnychelle/silvania-unhas, substitua os arquivos pelos arquivos desta versão, mantendo a pasta raiz (não envie a pasta externa do ZIP).
+3. Faça Commit changes e aguarde o GitHub Pages publicar.
+4. No iPhone, feche completamente o aplicativo e abra novamente com internet. A sessão existente deve ser recuperada automaticamente.
+
+IMPORTANTE:
+- Não apague dados do navegador, não limpe o armazenamento do site e não execute SQL.
+- Esta versão não altera nem exclui agendamentos, clientes, serviços ou despesas.
+- Se a sessão tiver expirado ou tiver sido encerrada pelo Supabase, será necessário entrar novamente.
