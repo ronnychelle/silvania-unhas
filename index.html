@@ -7,8 +7,8 @@
 <style>
 :root{--pink:#e83f91;--deep:#321323;--pale:#fff0f7;--line:#f0cddd;--muted:#806b76;--green:#21845b;--red:#a83350}
 *{box-sizing:border-box}body{margin:0;background:#fff6fa;color:#30232a;font:16px system-ui,-apple-system,Segoe UI,sans-serif}
-header{background:linear-gradient(130deg,#f7a4ca,#e83f91);color:#321323;padding:22px 15px;text-align:center;border-bottom:4px solid #321323}
-.logo{width:min(100%,230px);height:auto;max-height:none;object-fit:contain;display:block;margin:0 auto}h1{display:none;margin:4px 0;font-size:clamp(27px,6vw,38px);color:#fff;text-shadow:-2px -2px 0 #21121b,2px -2px 0 #21121b,-2px 2px 0 #21121b,2px 2px 0 #21121b}header p{display:none;margin:0;font-weight:650}
+header{background:linear-gradient(130deg,#f7a4ca,#e83f91);color:#321323;padding:clamp(12px,3vw,22px) 12px;text-align:center;border-bottom:4px solid #321323}
+.logo{width:clamp(150px,42vw,300px);max-width:calc(100vw - 36px);height:auto;max-height:30vh;object-fit:contain;display:block;margin:0 auto}h1{display:none;margin:4px 0;font-size:clamp(27px,6vw,38px);color:#fff;text-shadow:-2px -2px 0 #21121b,2px -2px 0 #21121b,-2px 2px 0 #21121b,2px 2px 0 #21121b}header p{display:none;margin:0;font-weight:650}
 main{max-width:1050px;margin:20px auto;padding:0 13px}.tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:15px}
 button{border:0;border-radius:11px;padding:11px 14px;background:var(--pink);color:white;font-weight:700;cursor:pointer}button:disabled{opacity:.45;cursor:not-allowed}
 .tab{background:#f4d7e5;color:#66334c}.tab.active{background:var(--deep);color:white}
@@ -85,8 +85,6 @@ table{width:100%;border-collapse:collapse;min-width:600px}td,th{text-align:left;
 <div class="card"><h2>Serviços e preços</h2><p class="small">Altere os preços conforme a tabela da Silvania. O valor é copiado para o agendamento no momento do cadastro.</p>
 <div class="actions" style="margin:12px 0"><button onclick="addService()">+ Adicionar novo serviço</button></div><div id="serviceEditor"></div></div>
 </section>
-<div class="card"><p id="syncStatus" class="small">Conexão com a nuvem: aguardando login.</p><div class="actions"><button class="secondary" onclick="exportBackup()">Exportar backup</button><button class="secondary" onclick="document.getElementById('importFile').click()">Importar backup</button><input id="importFile" type="file" accept="application/json" class="hidden" onchange="importBackup(event)"><button class="danger" onclick="logout()">Sair</button></div>
-<p class="small">Os registros são sincronizados com sua conta. Se ficar sem internet, as alterações ficam guardadas neste aparelho e serão enviadas quando a conexão voltar. Exporte backups periodicamente.</p></div>
 </div>
 </main><footer>Silvania Unhas · Agenda e caixa</footer>
 <script>
