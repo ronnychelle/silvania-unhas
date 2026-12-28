@@ -50,3 +50,6 @@ Versão v11: cabeçalho ainda mais compacto em celulares, com logo limitada a 18
 
 
 VERSAO 13 - Mantida a logo original da Silvania Unhas, sem alterar a arte. Ajustado somente o tamanho de exibicao para telas de celular e computador, preservando a proporcao original (sem esticar ou achatar).
+
+
+Versão 14: corrigida a leitura/sincronização no celular. O aplicativo consulta primeiro o Supabase e preserva registros locais ainda não enviados, sem substituir registros existentes na nuvem por uma cópia local antiga.
