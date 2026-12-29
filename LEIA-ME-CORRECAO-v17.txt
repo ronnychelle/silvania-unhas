@@ -1,0 +1,20 @@
+SILVANIA UNHAS - CORREÇÃO v17
+
+CORREÇÃO PRINCIPAL
+O service worker anterior (v16) armazenava em cache requisições GET de qualquer domínio. Isso incluía respostas da API do Supabase. Assim, o aplicativo podia reutilizar uma lista antiga de agendamentos em vez de consultar os registros atuais no banco.
+
+Na v17, requisições para domínios externos (incluindo Supabase e CDN) não são interceptadas nem armazenadas pelo cache offline. A página principal também passa a tentar buscar a versão mais recente na rede, usando a cópia local somente se estiver sem conexão.
+
+PUBLICAÇÃO
+1. No GitHub, abra o repositório ronnychelle/silvania-unhas.
+2. Substitua o arquivo sw.js pelo sw.js desta versão.
+3. Faça Commit changes.
+4. Aguarde a publicação do GitHub Pages.
+5. Feche completamente o app Silvania Unhas no iPhone e abra novamente conectado à internet. O navegador instalará o service worker v17 e limpará o cache antigo do aplicativo.
+6. Entre no app e confira se os 9 agendamentos aparecem.
+
+IMPORTANTE
+- Não apague dados do Supabase.
+- Não limpe manualmente os dados do site nem desinstale o app.
+- Esta correção não altera as tabelas nem exclui registros.
+- O arquivo index.html e os demais arquivos do app permanecem iguais à v16.
