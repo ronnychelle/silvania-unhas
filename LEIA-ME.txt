@@ -1,12 +1,2 @@
-SILVANIA UNHAS — AGENDA E CAIXA
-
-A Silvania cadastra os atendimentos combinados pelo WhatsApp. Ao salvar um agendamento com nome e telefone, a cliente passa a ficar salva na lista de sugestões.
-
-Para importar contatos que já estão no iPhone, siga as instruções do arquivo LEIA-ME-PUBLICACAO.txt. A importação usa um arquivo .vcf exportado pelo app Contatos do iPhone.
-
-Ao concluir um atendimento, use “Concluir / receber” para registrar a entrada no caixa. Registre compras e demais gastos na aba Caixa. Os serviços e preços podem ser alterados na aba Serviços e preços.
-
-Exporte backups regularmente e mantenha o arquivo .vcf e os dados dos clientes em local privado.
-
-
-Versão 14: corrigida a leitura/sincronização no celular. O aplicativo consulta primeiro o Supabase e preserva registros locais ainda não enviados, sem substituir registros existentes na nuvem por uma cópia local antiga.
+SILVANIA UNHAS — versão 16
+Correção de sincronização e recuperação de alterações pendentes. Consulte LEIA-ME-CORRECAO-v16.txt e LEIA-ME-PUBLICACAO.txt para publicar.

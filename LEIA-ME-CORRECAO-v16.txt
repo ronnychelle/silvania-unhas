@@ -1,0 +1,24 @@
+SILVANIA UNHAS — CORREÇÃO v16 (SINCRONIZAÇÃO)
+
+O que foi corrigido:
+1. As alterações feitas no aplicativo continuam sendo gravadas imediatamente no armazenamento local do aparelho.
+2. A sincronização com o Supabase agora trabalha com uma fila sequencial. Se houver outra alteração enquanto uma gravação estiver em andamento, ela será enviada em seguida.
+3. O aplicativo mantém a indicação de sincronização pendente quando ocorre falha de internet ou erro do Supabase.
+4. Ao reabrir o app com alterações pendentes, a versão local mais recente de cada registro prevalece sobre a cópia antiga do banco; assim, uma atualização local não é descartada só porque o registro já existe no Supabase.
+5. O registro de agendamento, recebimento e despesa aguarda a tentativa de sincronização antes de concluir a ação na tela.
+6. Cache do Service Worker atualizado para v16.
+7. A geração da data local foi padronizada para evitar diferenças de formato entre navegadores.
+
+PUBLICAÇÃO:
+1. Baixe e extraia o ZIP.
+2. No GitHub, abra o repositório ronnychelle/silvania-unhas.
+3. Substitua os arquivos existentes pelos arquivos que estão dentro do ZIP (não envie uma pasta externa).
+4. Faça Commit changes e aguarde o GitHub Pages publicar.
+5. No iPhone, feche completamente o aplicativo e abra novamente com internet. Se ainda abrir a versão antiga, feche o app, aguarde alguns minutos e abra novamente para receber o cache v16.
+
+IMPORTANTE:
+- Não execute SQL.
+- Não apague dados do navegador, não limpe o armazenamento do site e não exclua registros no Supabase.
+- Esta versão não apaga nem recria agendamentos, clientes, serviços ou despesas.
+- A versão local pendente é preservada até o Supabase confirmar a sincronização.
+- Se o status mostrar falha ao sincronizar, envie uma captura da mensagem para diagnóstico; não repita os lançamentos.

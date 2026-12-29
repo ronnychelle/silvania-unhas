@@ -1,55 +1,14 @@
-SILVANIA UNHAS — AGENDA, CAIXA E IMPORTAÇÃO DE CONTATOS
+SILVANIA UNHAS — PUBLICAÇÃO DA VERSÃO 16
 
-ANTES DE PUBLICAR ESTA VERSÃO
-1. Abra o painel do Supabase do projeto Silvania Unhas.
-2. Entre em SQL Editor > New query.
-3. Abra o arquivo CRIAR_TABELA_CLIENTES_SUPABASE.sql que acompanha este pacote.
-4. Copie todo o conteúdo, cole no SQL Editor e clique em Run.
-5. Confirme que apareceu Success.
-
-PUBLICAR NO GITHUB
-1. Extraia este ZIP no computador.
+1. Extraia o arquivo ZIP no computador.
 2. Abra o repositório ronnychelle/silvania-unhas no GitHub.
 3. Clique em Add file > Upload files.
-4. Envie todos os arquivos que estão dentro desta pasta, inclusive o SQL (ele pode ficar no repositório como documentação).
+4. Envie os arquivos que estão dentro desta pasta para a raiz do repositório, substituindo os arquivos antigos quando solicitado. Não envie a pasta externa.
 5. Clique em Commit changes e aguarde o GitHub Pages atualizar.
+6. No iPhone, feche completamente o app e abra novamente com internet.
 
-IMPORTAR CONTATOS DO IPHONE
-1. No iPhone, abra o app Contatos.
-2. Entre em Listas e localize a lista de contatos (por exemplo, Todos os Contatos).
-3. Toque e segure a lista e escolha Exportar.
-4. Selecione os campos e salve/compartilhe o arquivo no app Arquivos. O arquivo deve terminar em .vcf.
-5. Abra o Silvania Unhas no Safari, entre na Agenda e toque em Importar contatos do iPhone.
-6. Escolha o arquivo .vcf salvo no app Arquivos.
-7. Aguarde a mensagem de sincronização. Depois, os nomes aparecerão como sugestões ao digitar no campo Nome da cliente; ao selecionar um nome, o telefone será preenchido.
-
-OBSERVAÇÕES
-- O iPhone pedirá que a pessoa escolha o arquivo; o aplicativo não lê a agenda ou o WhatsApp escondido/automaticamente.
-- Contatos que aparecem apenas nas conversas do WhatsApp precisam primeiro ser salvos/exportados como contato, ou cadastrados manualmente no agendamento.
-- Os contatos importados ficam vinculados à conta da Silvania e sincronizam com a nuvem pela tabela public.clients no Supabase. Na primeira entrada após publicar esta versão, os nomes e telefones que já aparecem nos agendamentos antigos também são aproveitados para preencher o cadastro de clientes.
-- Novas clientes também são adicionadas ao cadastro quando um agendamento é salvo com nome e telefone.
-- O app não importa mensagens, fotos nem histórico de conversas do WhatsApp.
-- Não compartilhe o arquivo .vcf publicamente: ele contém dados pessoais de clientes.
-
-ARQUIVOS
-- index.html: aplicativo Silvania Unhas.
-- manifest.webmanifest e ícones: instalação no iPhone/Android.
-- sw.js: cache offline do aplicativo.
-- CRIAR_TABELA_CLIENTES_SUPABASE.sql: configuração necessária para sincronizar os contatos.
-
-
-VERSÃO v8: área inferior de status da nuvem, botões de backup e Sair e texto explicativo removidos da tela principal. A sincronização automática continua ativa.
-
-Versão v9: logo ampliada e responsiva, mantendo proporção em celulares e computadores.
-
-
-Versão v10: cabeçalho reduzido em celulares para mostrar mais conteúdo da agenda; logo continua proporcional e responsiva.
-
-
-Versão v11: cabeçalho ainda mais compacto em celulares, com logo limitada a 180px de largura e 10vh de altura. Cache atualizado para forçar a atualização.
-
-
-VERSAO 13 - Mantida a logo original da Silvania Unhas, sem alterar a arte. Ajustado somente o tamanho de exibicao para telas de celular e computador, preservando a proporcao original (sem esticar ou achatar).
-
-
-Versão 14: corrigida a leitura/sincronização no celular. O aplicativo consulta primeiro o Supabase e preserva registros locais ainda não enviados, sem substituir registros existentes na nuvem por uma cópia local antiga.
+IMPORTANTE:
+- Não execute SQL nesta atualização.
+- Não apague dados do navegador, não limpe o armazenamento do site e não exclua registros do Supabase.
+- Esta versão mantém a sessão e os cadastros existentes.
+- Se o status de sincronização indicar erro, tire uma captura e envie antes de repetir qualquer lançamento.
