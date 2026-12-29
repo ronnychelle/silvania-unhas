@@ -1,0 +1,21 @@
+SILVANIA UNHAS - AJUSTES v19
+
+ALTERAÇÕES
+1. Incluída a ação "Desistiu / liberar horário" nos agendamentos ainda agendados.
+2. Ao confirmar a desistência, o registro permanece no histórico com situação "Desistência · horário liberado".
+3. O horário deixa de bloquear novos agendamentos imediatamente, pois a validação de conflitos ignora registros cancelados/desistências.
+4. O agendamento desistido não entra no caixa como atendimento pago.
+5. O botão de desistência não aparece para atendimentos já concluídos, evitando cancelar um serviço finalizado.
+6. Cache do aplicativo atualizado para v19 para forçar a atualização no iPhone.
+
+PUBLICAÇÃO
+1. Extraia todos os arquivos deste ZIP.
+2. No GitHub, abra o repositório ronnychelle/silvania-unhas.
+3. Envie/substitua todos os arquivos extraídos na raiz do repositório, incluindo index.html e sw.js.
+4. Faça Commit changes e aguarde o GitHub Pages publicar.
+5. Feche completamente o app no iPhone e abra novamente conectado à internet.
+
+IMPORTANTE
+- Não execute SQL e não apague dados do Supabase.
+- A situação cancelado já é aceita pela estrutura atual do banco; não é necessária alteração no Supabase.
+- A desistência mantém o registro para histórico e libera o horário para outro cliente.
