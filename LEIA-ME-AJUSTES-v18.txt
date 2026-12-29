@@ -1,0 +1,17 @@
+SILVANIA UNHAS - AJUSTES v18
+
+ALTERAÇÕES
+1. Campo de horário agora permite selecionar hora e minutos, de minuto em minuto.
+2. A validação considera a duração do serviço, evita sobreposição com outros agendamentos, mantém o expediente das 08:00 às 17:00 e respeita o almoço das 12:00 às 13:00.
+3. Agendamentos marcados como concluídos e pagos ficam destacados em verde na lista.
+
+PUBLICAÇÃO
+1. Extraia todos os arquivos deste ZIP.
+2. No GitHub, abra o repositório ronnychelle/silvania-unhas.
+3. Envie/substitua todos os arquivos extraídos na raiz do repositório, incluindo index.html e sw.js.
+4. Faça Commit changes e aguarde o GitHub Pages publicar.
+5. Feche completamente o app no iPhone e abra novamente conectado à internet.
+
+IMPORTANTE
+- Não execute SQL e não apague dados do Supabase.
+- Os dados e as tabelas existentes foram preservados; esta atualização altera somente a interface e a validação do horário.
