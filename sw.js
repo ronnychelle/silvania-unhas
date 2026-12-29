@@ -1,6 +1,6 @@
-// Silvania Unhas - v18
+// Silvania Unhas - v20
 // IMPORTANTE: nunca armazenar respostas de APIs externas (especialmente Supabase).
-const CACHE = 'silvania-unhas-v19';
+const CACHE = 'silvania-unhas-v20';
 const FILES = ['./', './index.html', './manifest.webmanifest', './icon-192.png', './icon-512.png'];
 
 self.addEventListener('install', event => {

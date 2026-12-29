@@ -1,0 +1,20 @@
+SILVANIA UNHAS - AJUSTE v20
+
+ALTERAÇÃO
+- Expediente estendido para permitir agendamentos até às 19:00.
+- A duração do serviço continua sendo considerada: o atendimento precisa terminar até às 19:00.
+- Exemplo: serviço de 60 minutos pode começar até às 18:00; serviço de 30 minutos pode começar até às 18:30.
+- O intervalo de almoço das 12:00 às 13:00 continua bloqueado.
+- Mantidas as funções de desistência/liberação de horário, destaque verde para concluído e pago, sincronização Supabase e demais recursos da versão anterior.
+- Cache atualizado para v20 para forçar a atualização no iPhone.
+
+PUBLICAÇÃO
+1. Extraia todos os arquivos deste ZIP.
+2. No GitHub, abra o repositório ronnychelle/silvania-unhas.
+3. Envie/substitua todos os arquivos extraídos na raiz do repositório, incluindo index.html e sw.js.
+4. Faça Commit changes e aguarde o GitHub Pages publicar.
+5. Feche completamente o app no iPhone e abra novamente conectado à internet.
+
+IMPORTANTE
+- Não execute SQL.
+- Não apague dados do Supabase.
