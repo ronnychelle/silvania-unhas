@@ -1,0 +1,17 @@
+SILVANIA UNHAS — AJUSTE v21
+
+ALTERAÇÕES
+- O campo de horário aceita qualquer hora do dia, de 00:00 a 23:59, com seleção de minutos.
+- Removidos os limites fixos de expediente (08:00–19:00) e o bloqueio automático do almoço.
+- Continua impedindo sobreposição com outro agendamento ativo, considerando a duração do serviço.
+- Mantidos os dados, clientes, serviços, caixa e sincronização com Supabase.
+
+PUBLICAÇÃO
+1. Abra o repositório ronnychelle/silvania-unhas no GitHub.
+2. Envie/substitua na raiz os arquivos index.html e sw.js deste pacote.
+3. Faça Commit changes e aguarde o GitHub Pages publicar.
+4. Feche completamente o app no iPhone e abra novamente conectado à internet.
+
+IMPORTANTE
+- Não execute SQL.
+- Não apague dados do Supabase nem os dados do navegador.
