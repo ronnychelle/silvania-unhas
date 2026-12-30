@@ -1,0 +1,18 @@
+SILVANIA UNHAS — ATUALIZAÇÃO v23
+
+ALTERAÇÕES
+- Na lista de compromissos, a data agora aparece no formato DD/MM/AA (exemplo: 30/12/26).
+- O horário aparece em negrito e no formato HH:MM.
+- Mantidas as alterações da v22: agendamento em qualquer horário e WhatsApp opcional.
+- Cache do aplicativo atualizado para v23.
+
+PUBLICAÇÃO
+1. Extraia os arquivos deste ZIP.
+2. No GitHub, abra o repositório ronnychelle/silvania-unhas.
+3. Envie/substitua index.html e sw.js na raiz do repositório.
+4. Clique em Commit changes e aguarde o GitHub Pages publicar.
+5. Feche completamente o aplicativo no celular e abra novamente conectado à internet.
+
+IMPORTANTE
+- Não execute SQL.
+- Não apague dados do Supabase nem os dados do navegador.

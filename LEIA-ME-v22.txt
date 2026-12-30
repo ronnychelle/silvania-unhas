@@ -1,0 +1,19 @@
+SILVANIA UNHAS — VERSÃO 22
+
+ALTERAÇÃO
+- WhatsApp deixou de ser obrigatório no cadastro de agendamentos.
+- É possível salvar o agendamento informando somente o nome da cliente, serviço, data e horário.
+- Quando houver telefone, ele continua sendo salvo e associado ao cadastro da cliente.
+- Clientes sem telefone não são enviados para a tabela clients, pois essa tabela exige telefone; o agendamento é salvo normalmente com o campo de telefone vazio.
+- Mantidas as demais funções da versão 21, incluindo horários livres e prevenção de conflitos.
+
+PUBLICAÇÃO
+1. Extraia os arquivos deste ZIP.
+2. No GitHub, abra ronnychelle/silvania-unhas.
+3. Envie/substitua index.html, sw.js e este arquivo de instruções na raiz do repositório.
+4. Clique em Commit changes e aguarde o GitHub Pages publicar.
+5. Feche completamente o app no iPhone e abra novamente conectado à internet.
+
+IMPORTANTE
+- Não execute SQL.
+- Não apague dados do Supabase nem dados do navegador.
